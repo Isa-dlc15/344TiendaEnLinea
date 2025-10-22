@@ -1,0 +1,7 @@
+http://www.fpdf.org
+
+descargar versión v1.86 en ZIP y descomprimirlo en el proyecto
+
+Nombre db: bd_344tienda
+Usuario: desarrollo344
+Contraseña de usuario: 344desarrollo
